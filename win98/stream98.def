@@ -1,0 +1,8 @@
+; STREAM.SYS (Windows 98 SE stream class driver) functions W98CAM.SYS uses.
+; Import names are undecorated, as in the Windows 2000 DDK stream.lib
+; (docs/KS-NOTES.md 2.5); the two notifications are cdecl varargs.
+LIBRARY STREAM.SYS
+EXPORTS
+StreamClassRegisterAdapter@12
+StreamClassDeviceNotification
+StreamClassStreamNotification
