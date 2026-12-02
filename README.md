@@ -67,7 +67,7 @@ build checks that the driver imports only what Windows 98 SE exports
 
 ## What is not here
 
-`VAIOSETUP.EXE`, which installs this on a VAIO, is in the
+`SETUP.EXE`, which installs this on the computer, is in the
 [win98-pc](https://github.com/simaitis-arturas/win98-pc) repository, which keeps the built files from here
 (`machines/<model>/win98-cam/`). No vendor file is in this repository, and
 none may be added.

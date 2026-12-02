@@ -148,7 +148,7 @@ static void note(struct dev *x, const WCHAR *name, ULONG v)
 
 /* the camera's capture and video interfaces, with the values DirectShow and
  * the VfW mapper look for (KsProxy as its filter, its name): what an INF's
- * AddInterface would write, so VAIOSETUP can install the driver without
+ * AddInterface would write, so Setup can install the driver without
  * Windows' Update Driver wizard. STREAM.SYS registers the same interfaces
  * (reference string GLOBAL) from the topology; registering is idempotent. */
 static void register_interfaces(struct dev *x)
