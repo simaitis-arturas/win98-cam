@@ -9,7 +9,7 @@
 #include <vfw.h>
 
 #define APP_NAME    "Camera"
-#define REG_KEY     "Software\\VAIO98\\Camera"
+#define REG_KEY     "Software\\WIN98PC\\Camera"
 #define MAX_DEVS    10
 #define STATUS_H    22
 
@@ -473,7 +473,7 @@ int WINAPI WinMain(HINSTANCE hi, HINSTANCE prev, LPSTR cmd, int show)
     wc.hIcon = LoadIconA(hi, MAKEINTRESOURCEA(1));
     wc.hCursor = LoadCursorA(0, (LPCSTR)IDC_ARROW);
     wc.hbrBackground = GetStockObject(BLACK_BRUSH);
-    wc.lpszClassName = "VAIO98Camera";
+    wc.lpszClassName = "WIN98PCCamera";
     RegisterClassA(&wc);
     fit = (int)reg_get("Fit", 0);
     main_wnd = CreateWindowA(wc.lpszClassName, APP_NAME, WS_OVERLAPPEDWINDOW, CW_USEDEFAULT, CW_USEDEFAULT,
